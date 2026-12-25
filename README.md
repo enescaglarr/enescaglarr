@@ -25,7 +25,6 @@ I like understanding systems end-to-end: from the data pipeline that feeds a mod
 - [**multi-agent-personal-assistant**](https://github.com/enescaglarr/multi-agent-personal-assistant): AutoGen SelectorGroupChat routing Gmail, Calendar, weather and search to specialized agents
 - [**movie-knowledge-graph-rag**](https://github.com/enescaglarr/movie-knowledge-graph-rag): knowledge-graph RAG on Neo4j + Gemini with Cypher fixes driven by failure testing
 - [**document-type-classifier**](https://github.com/enescaglarr/document-type-classifier): 5-class ID document classifier, from-scratch CNN to fine-tuned MobileNetV2 at 97.5%
-- [**resume-jd-scorer**](https://github.com/enescaglarr/resume-jd-scorer): Gemini embeddings + Groq for resume-to-JD matching, Streamlit + PDF report
 
 Write-ups and interactive demos for the four featured projects and the first four below them: [enescaglar.com](https://enescaglar.com)
 
